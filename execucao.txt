@@ -1,0 +1,7 @@
+t=00s conta-a: recusado (esperado: recusado)
+t=01s conta-a: recusado (esperado: recusado)
+t=02s conta-a: recusado (esperado: recusado)
+t=03s conta-a: bloqueado (esperado: bloqueado)
+t=04s conta-b: aceito (esperado: aceito)
+t=32s conta-a: aceito (esperado: aceito)
+6 verificações passaram.
